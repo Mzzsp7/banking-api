@@ -88,16 +88,15 @@ src/main/java/com/miguel/bankingapi/
 ### Transações
 
 | Método | Endpoint | Descrição |  |
-|--------|---|---|---|
-| `PUTT` | `/accounts/{id}/deposit?value=100` | Realizar depósito |
-| `PUT`  | `/accounts/{id}/withdraw?value=50` | Realizar saque |
-| `GET`  | `/transactions/{accountId}` | Histórico de transações |
+|-------|---|---|---|
+| `PUT` | `/accounts/{id}/deposit?value=100` | Realizar depósito |
+| `PUT` | `/accounts/{id}/withdraw?value=50` | Realizar saque |
+| `GET` | `/transactions/{accountId}` | Histórico de transações |
 
 ### Exemplos de requisição
 
 **Criar conta:**
 ```json
-POST /accounts
 {
   "ownerName": "Miguel"
 }
@@ -113,8 +112,8 @@ POST /accounts
 ```
 
 **Depósito:**
-```json
-POST /accounts/1/deposit
+```bash
+PUT /accounts/1/deposit?value=500
 {
   "amount": 500.00
 }
